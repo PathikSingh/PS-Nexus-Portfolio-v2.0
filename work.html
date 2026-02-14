@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pathik Singh - Selected Works and Projects">
+    <title>My Work | Pathik Singh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Floating Gradient Orbs -->
+    <div class="gradient-orb orb-1"></div>
+    <div class="gradient-orb orb-2"></div>
+    <div class="gradient-orb orb-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Pathik.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="work.html" class="active">Work</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Let's Talk</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <div class="menu-overlay"></div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb reveal">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="work.html">Work</a>
+            </div>
+            <h1 class="reveal">My Work</h1>
+            <p class="reveal">A collection of projects showcasing my expertise in design and development</p>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="work-page-section">
+        <div class="container">
+            <!-- Filter Tabs -->
+            <div class="filter-tabs reveal">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="web">Web Design</button>
+                <button class="filter-tab" data-filter="development">Development</button>
+                <button class="filter-tab" data-filter="branding">Branding</button>
+            </div>
+
+            <!-- Project Grid -->
+            <div class="work-grid">
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-image">
+                        <i class="fas fa-layer-group"></i>
+                        <div class="project-overlay">
+                            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Web Design</span>
+                            <span class="project-tag">UI/UX</span>
+                        </div>
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-featured online store with seamless user experience</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="development">
+                    <div class="project-image">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="project-overlay">
+                            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Mobile</span>
+                            <span class="project-tag">Development</span>
+                        </div>
+                        <h3>Mobile Application</h3>
+                        <p>Responsive mobile-first web app with beautiful UI</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-image">
+                        <i class="fas fa-vr-cardboard"></i>
+                        <div class="project-overlay">
+                            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">3D</span>
+                            <span class="project-tag">WebGL</span>
+                        </div>
+                        <h3>3D Visualization</h3>
+                        <p>Immersive 3D experience with interactive elements</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="branding">
+                    <div class="project-image">
+                        <i class="fas fa-palette"></i>
+                        <div class="project-overlay">
+                            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Branding</span>
+                            <span class="project-tag">Design</span>
+                        </div>
+                        <h3>Brand Identity</h3>
+                        <p>Complete brand identity design for a startup</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="development">
+                    <div class="project-image">
+                        <i class="fas fa-rocket"></i>
+                        <div class="project-overlay">
+                            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Development</span>
+                            <span class="project-tag">React</span>
+                        </div>
+                        <h3>SaaS Dashboard</h3>
+                        <p>Feature-rich dashboard for business analytics</p>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-image">
+                        <i class="fas fa-store"></i>
+                        <div class="project-overlay">
+                            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Web Design</span>
+                            <span class="project-tag">E-Commerce</span>
+                        </div>
+                        <h3>Online Marketplace</h3>
+                        <p>Multi-vendor marketplace platform</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="reveal">
+                <h2>Have a Project in Mind? <span class="gradient-text">Let's Work Together</span></h2>
+                <p>I'm always excited to discuss new projects and creative ideas.</p>
+                <a href="contact.html" class="btn btn-primary">Start a Project <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Pathik.</a>
+                    <p>Creative developer crafting stunning digital experiences with cutting-edge technology.</p>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/pathik-singh" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com/pathik_singh" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="contact.html">Web Development</a></li>
+                        <li><a href="contact.html">UI/UX Design</a></li>
+                        <li><a href="contact.html">Brand Identity</a></li>
+                        <li><a href="contact.html">Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates and insights.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pathik Singh. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
